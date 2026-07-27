@@ -1,0 +1,5 @@
+node_modules
+.env
+
+# ★ frontend/dist は .gitignore に入れない（15-5 で commit して push する）。
+#   Vite が生成する既定の .gitignore には dist が入るので、要注意。
